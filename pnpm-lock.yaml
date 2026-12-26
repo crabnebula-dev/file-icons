@@ -164,7 +164,7 @@ settings:
 
 overrides:
   '@puppeteer/browsers@<3.0.0': ^3.0.0
-  deepmerge-ts@<8.0.0: ^8.0.0
+  deepmerge-ts@<8.0.0: ^9.0.0
 
 importers:
 
@@ -175,7 +175,7 @@ importers:
         version: 5.0.5(vite@8.2.2(esbuild@0.28.2)(jiti@2.7.0))(vitest@5.0.2)
       '@vitest/browser-webdriverio':
         specifier: ^5.0.0
-        version: 5.0.0(vite@8.2.2(esbuild@0.28.2)(jiti@2.7.0))(vitest@5.0.2)(webdriverio@9.32.0(supports-color@7.2.0)(yauzl@2.10.0))
+        version: 5.0.0(vite@8.2.2(esbuild@0.28.2)(jiti@2.7.0))(vitest@5.0.2)(webdriverio@9.32.0(supports-color@7.2.0))
       esbuild:
         specifier: ^0.28.2
         version: 0.28.2
@@ -190,10 +190,10 @@ importers:
         version: 3.6.0(vite@8.2.2(esbuild@0.28.2)(jiti@2.7.0))
       vitest:
         specifier: ^5.0.2
-        version: 5.0.2(@vitest/browser-webdriverio@5.0.0)(@vitest/ui@5.0.2)(vite@8.2.2(esbuild@0.28.2)(jiti@2.7.0))
+        version: 5.0.2(@vitest/browser-webdriverio@5.0.0)(vite@8.2.2(esbuild@0.28.2)(jiti@2.7.0))
       webdriverio:
         specifier: ^9.31.5
-        version: 9.32.0(supports-color@7.2.0)(yauzl@2.10.0)
+        version: 9.32.0(supports-color@7.2.0)
 
 packages:
 
@@ -670,9 +670,6 @@ packages:
       vite:
         optional: true
 
-  '@vitest/pretty-format@5.0.2':
-    resolution: {integrity: sha512-YHM+mQQ7N1ROHMugJ7P/M+fC/q1G4zs/iAMZZCvhHcY8WkwPQcXBHD+z18oz+808Cfa12K7jOr3XPQMcLIovjw==}
-
   '@vitest/pretty-format@5.0.5':
     resolution: {integrity: sha512-24sSdIlMA9DVPXnYiB9siwU0bTd887Y9jX3+vabztCSsvHwo7ipvJ/a2L3Rljw8+2rK1f5fCj3h5U9I/Jsqgbw==}
 
@@ -682,18 +679,10 @@ packages:
   '@vitest/spy@5.0.5':
     resolution: {integrity: sha512-lwJRExuH417257Q5wv9QYugN9IMJkoxcrKrYxGPQkBzl7wlNpTUxD/5yNX4ESKVUIShKPgkGchYPFMWOOk0wzw==}
 
-  '@vitest/ui@5.0.2':
-    resolution: {integrity: sha512-FRGWhLK/S+aaAtty/5d+jTtY5l+9pGNcjz6IHbyUiP3VWs6a+zIgU4lc1SzWCR7H+OXgetAI06i/VpCWQmVorQ==}
-    peerDependencies:
-      vitest: 5.0.2
-
   '@vitest/ui@5.0.5':
     resolution: {integrity: sha512-dCoGUOdgmCaSB2g+WQ/spPCBkytAWdNUkFSXY4z+eYp2d8JEOY8v0uDRaJTG9qf/kTlTVZ4CuYMYMz/f1HS/qQ==}
     peerDependencies:
       vitest: 5.0.5
-
-  '@vitest/utils@5.0.2':
-    resolution: {integrity: sha512-mgpUtxFhKeOKVaArBVHNJGdYHAeRh135o59l13uVmPUCS1OUtis5pBqXEgE25iqRgFqEBwXvJlkhknRsYnMeqg==}
 
   '@vitest/utils@5.0.5':
     resolution: {integrity: sha512-/rBu7gzLDQI/SC79Tn98b5DwOgaHU/Gt4I9OVeP3YofzNaYtbImRCOJQmT1S6vOJg9gEIlWC+r3QxKkjuSa1nQ==}
@@ -798,9 +787,6 @@ packages:
   brace-expansion@5.0.12:
     resolution: {integrity: sha512-YovQ3rzhaLMIrDjNDMkNS01tea93qhEhG5xy8f6+R0l+dw3Ki+5sCoIoI942iuLZTHWogWktgwVDhU09iNEimQ==}
     engines: {node: 20 || >=22}
-
-  buffer-crc32@0.2.13:
-    resolution: {integrity: sha512-VO9Ht/+p3SN7SKWqcrgEzjGbRSJYTx+Q1pTQC0wrWqHx0vpJraQ6GtHx8tvcg1rlK1byhU5gccxgOgj7B0TDkQ==}
 
   buffer-crc32@1.0.0:
     resolution: {integrity: sha512-Db1SbgBS/fg/392AblrMJk97KggmvYhr4pB5ZIMTWtaivCPMWLkmb7m21cJvpvgK+J3nsU2CmmixNBZx4vFj/w==}
@@ -988,9 +974,6 @@ packages:
 
   fast-fifo@1.3.2:
     resolution: {integrity: sha512-/d9sfos4yxzpwkDkuN7k2SqFKtYNmCTzgfEpz82x34IM9/zc8KGxQoXg1liNC/izpRM/MBdt44Nmx41ZWqk+FQ==}
-
-  fd-slicer@1.1.0:
-    resolution: {integrity: sha512-cE1qsB/VwyQozZ+q1dGxR8LBYNZeofhEdUNGSMbQD3Gw2lAzX9Zb3uIU6Ebc/Fmyjo9AWWfnn0AUCHqtevs/8g==}
 
   fdir@6.5.0:
     resolution: {integrity: sha512-tIbYtZbucOs0BRGqPJkshJUYdL+SDH7dVM8gjy+ERp3WAUjLEFJE+02kanyHtwjWOnwrKYBiwAmM0p4kLJAnXg==}
@@ -1419,9 +1402,6 @@ packages:
   pathe@2.0.3:
     resolution: {integrity: sha512-WUjGcAqP1gQacoQe+OBJsFA7Ld4DyXuUIjZ5cc75cLHvJ7dtNsTugphxIADwspS+AraAUePCKrSVtPLFj/F88w==}
 
-  pend@1.2.0:
-    resolution: {integrity: sha512-F3asv42UuXchdzt+xXqfW1OGlVBe+mxa2mqI0pg5yAHZPvFmY3Y6drSf/GQ1A86WgWEN9Kzh/WrgKa6iGcHXLg==}
-
   picocolors@1.1.1:
     resolution: {integrity: sha512-xceH2snhtb5M9liqDsmEw56le376mTZkEX/jEb/RxNFyegNul7eNslCXP9FDj/Lcu0X8KEyMceP2ntpaHrDEVA==}
 
@@ -1803,9 +1783,6 @@ packages:
     resolution: {integrity: sha512-2rAgRKu54VsHkqI0/tYkmluGXHD4KW7yZoycuqDQ15QOTnc2VVfy0nN/1eMhnQLO00A+dwtK20xuCnc1YGeUyg==}
     engines: {node: ^20.19.0 || ^22.12.0 || >=23}
 
-  yauzl@2.10.0:
-    resolution: {integrity: sha512-p4a9I6X6nu6IhoGmBqAcbJy1mlC4j27vEPZX9F4L4/vZT3Lyq1VkFHw/V/PUcB9Buo+DG3iHkT0x3Qya58zc3g==}
-
   zip-stream@7.0.5:
     resolution: {integrity: sha512-dSvYKdvLsAHCDqPOhIwk/q5CvuWtTB3Dgpoe0uVEFjTzIOAmsQpprX25InCvrvJsirEbu1OHyy67n/kAj1Sw/w==}
     engines: {node: '>=18'}
@@ -1921,12 +1898,10 @@ snapshots:
     dependencies:
       spacetrim: 0.11.27
 
-  '@puppeteer/browsers@3.2.1(yauzl@2.10.0)':
+  '@puppeteer/browsers@3.2.1':
     dependencies:
       modern-tar: 0.8.4
       yargs: 18.1.0
-    optionalDependencies:
-      yauzl: 2.10.0
 
   '@rolldown/binding-android-arm-eabi@1.2.6':
     optional: true
@@ -2056,11 +2031,11 @@ snapshots:
   '@typescript/typescript-win32-x64@7.0.2':
     optional: true
 
-  '@vitest/browser-webdriverio@5.0.0(vite@8.2.2(esbuild@0.28.2)(jiti@2.7.0))(vitest@5.0.2)(webdriverio@9.32.0(supports-color@7.2.0)(yauzl@2.10.0))':
+  '@vitest/browser-webdriverio@5.0.0(vite@8.2.2(esbuild@0.28.2)(jiti@2.7.0))(vitest@5.0.2)(webdriverio@9.32.0(supports-color@7.2.0))':
     dependencies:
       '@vitest/browser': 5.0.5(vite@8.2.2(esbuild@0.28.2)(jiti@2.7.0))(vitest@5.0.2)
-      vitest: 5.0.2(@vitest/browser-webdriverio@5.0.0)(@vitest/ui@5.0.2)(vite@8.2.2(esbuild@0.28.2)(jiti@2.7.0))
-      webdriverio: 9.32.0(supports-color@7.2.0)(yauzl@2.10.0)
+      vitest: 5.0.2(@vitest/browser-webdriverio@5.0.0)(vite@8.2.2(esbuild@0.28.2)(jiti@2.7.0))
+      webdriverio: 9.32.0(supports-color@7.2.0)
     transitivePeerDependencies:
       - bufferutil
       - msw
@@ -2077,7 +2052,7 @@ snapshots:
       pngjs: 7.0.0
       sirv: 3.0.2
       tinyrainbow: 3.2.0
-      vitest: 5.0.2(@vitest/browser-webdriverio@5.0.0)(@vitest/ui@5.0.2)(vite@8.2.2(esbuild@0.28.2)(jiti@2.7.0))
+      vitest: 5.0.2(@vitest/browser-webdriverio@5.0.0)(vite@8.2.2(esbuild@0.28.2)(jiti@2.7.0))
       ws: 8.22.1
     transitivePeerDependencies:
       - bufferutil
@@ -2103,11 +2078,6 @@ snapshots:
     optionalDependencies:
       vite: 8.2.2(esbuild@0.28.2)(jiti@2.7.0)
 
-  '@vitest/pretty-format@5.0.2':
-    dependencies:
-      tinyrainbow: 3.2.0
-    optional: true
-
   '@vitest/pretty-format@5.0.5':
     dependencies:
       tinyrainbow: 3.2.0
@@ -2115,17 +2085,6 @@ snapshots:
   '@vitest/spy@5.0.2': {}
 
   '@vitest/spy@5.0.5': {}
-
-  '@vitest/ui@5.0.2(vitest@5.0.2)':
-    dependencies:
-      '@vitest/utils': 5.0.2
-      fflate: 0.8.3
-      flatted: 3.4.4
-      pathe: 2.0.3
-      sirv: 3.0.2
-      tinyrainbow: 3.2.0
-      vitest: 5.0.2(@vitest/browser-webdriverio@5.0.0)(@vitest/ui@5.0.2)(vite@8.2.2(esbuild@0.28.2)(jiti@2.7.0))
-    optional: true
 
   '@vitest/ui@5.0.5(vitest@5.0.2)':
     dependencies:
@@ -2135,14 +2094,7 @@ snapshots:
       pathe: 2.0.3
       sirv: 3.0.2
       tinyrainbow: 3.2.0
-      vitest: 5.0.2(@vitest/browser-webdriverio@5.0.0)(@vitest/ui@5.0.2)(vite@8.2.2(esbuild@0.28.2)(jiti@2.7.0))
-
-  '@vitest/utils@5.0.2':
-    dependencies:
-      '@vitest/pretty-format': 5.0.2
-      convert-source-map: 2.0.0
-      tinyrainbow: 3.2.0
-    optional: true
+      vitest: 5.0.2(@vitest/browser-webdriverio@5.0.0)(vite@8.2.2(esbuild@0.28.2)(jiti@2.7.0))
 
   '@vitest/utils@5.0.5':
     dependencies:
@@ -2150,11 +2102,11 @@ snapshots:
       convert-source-map: 2.0.0
       tinyrainbow: 3.2.0
 
-  '@wdio/config@9.32.0(supports-color@7.2.0)(yauzl@2.10.0)':
+  '@wdio/config@9.32.0(supports-color@7.2.0)':
     dependencies:
       '@wdio/logger': 9.29.1
       '@wdio/types': 9.32.0
-      '@wdio/utils': 9.32.0(supports-color@7.2.0)(yauzl@2.10.0)
+      '@wdio/utils': 9.32.0(supports-color@7.2.0)
       deepmerge-ts: 8.0.2
       glob: 10.5.0
       import-meta-resolve: 4.1.0
@@ -2182,9 +2134,9 @@ snapshots:
     dependencies:
       '@types/node': 20.14.8
 
-  '@wdio/utils@9.32.0(supports-color@7.2.0)(yauzl@2.10.0)':
+  '@wdio/utils@9.32.0(supports-color@7.2.0)':
     dependencies:
-      '@puppeteer/browsers': 3.2.1(yauzl@2.10.0)
+      '@puppeteer/browsers': 3.2.1
       '@wdio/logger': 9.29.1
       '@wdio/types': 9.32.0
       decamelize: 6.0.1
@@ -2263,9 +2215,6 @@ snapshots:
   brace-expansion@5.0.12:
     dependencies:
       balanced-match: 4.0.4
-
-  buffer-crc32@0.2.13:
-    optional: true
 
   buffer-crc32@1.0.0: {}
 
@@ -2479,11 +2428,6 @@ snapshots:
   fast-deep-equal@2.0.1: {}
 
   fast-fifo@1.3.2: {}
-
-  fd-slicer@1.1.0:
-    dependencies:
-      pend: 1.2.0
-    optional: true
 
   fdir@6.5.0(picomatch@4.0.7):
     optionalDependencies:
@@ -2732,9 +2676,6 @@ snapshots:
 
   pathe@2.0.3: {}
 
-  pend@1.2.0:
-    optional: true
-
   picocolors@1.1.1: {}
 
   picomatch@4.0.7: {}
@@ -2979,7 +2920,7 @@ snapshots:
       fsevents: 2.3.3
       jiti: 2.7.0
 
-  vitest@5.0.2(@vitest/browser-webdriverio@5.0.0)(@vitest/ui@5.0.2)(vite@8.2.2(esbuild@0.28.2)(jiti@2.7.0)):
+  vitest@5.0.2(@vitest/browser-webdriverio@5.0.0)(vite@8.2.2(esbuild@0.28.2)(jiti@2.7.0)):
     dependencies:
       '@types/chai': 5.2.3
       '@vitest/mocker': 5.0.2(vite@8.2.2(esbuild@0.28.2)(jiti@2.7.0))
@@ -2996,8 +2937,7 @@ snapshots:
       vite: 8.2.2(esbuild@0.28.2)(jiti@2.7.0)
       why-is-node-running: 3.2.2
     optionalDependencies:
-      '@vitest/browser-webdriverio': 5.0.0(vite@8.2.2(esbuild@0.28.2)(jiti@2.7.0))(vitest@5.0.2)(webdriverio@9.32.0(supports-color@7.2.0)(yauzl@2.10.0))
-      '@vitest/ui': 5.0.2(vitest@5.0.2)
+      '@vitest/browser-webdriverio': 5.0.0(vite@8.2.2(esbuild@0.28.2)(jiti@2.7.0))(vitest@5.0.2)(webdriverio@9.32.0(supports-color@7.2.0))
     transitivePeerDependencies:
       - msw
 
@@ -3009,15 +2949,15 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  webdriver@9.32.0(supports-color@7.2.0)(yauzl@2.10.0):
+  webdriver@9.32.0(supports-color@7.2.0):
     dependencies:
       '@types/node': 20.14.8
       '@types/ws': 8.5.10
-      '@wdio/config': 9.32.0(supports-color@7.2.0)(yauzl@2.10.0)
+      '@wdio/config': 9.32.0(supports-color@7.2.0)
       '@wdio/logger': 9.29.1
       '@wdio/protocols': 9.31.5
       '@wdio/types': 9.32.0
-      '@wdio/utils': 9.32.0(supports-color@7.2.0)(yauzl@2.10.0)
+      '@wdio/utils': 9.32.0(supports-color@7.2.0)
       deepmerge-ts: 8.0.2
       https-proxy-agent: 7.0.6(supports-color@7.2.0)
       undici: 6.29.1
@@ -3029,16 +2969,16 @@ snapshots:
       - utf-8-validate
       - yauzl
 
-  webdriverio@9.32.0(supports-color@7.2.0)(yauzl@2.10.0):
+  webdriverio@9.32.0(supports-color@7.2.0):
     dependencies:
       '@types/node': 20.14.8
       '@types/sinonjs__fake-timers': 8.1.5
-      '@wdio/config': 9.32.0(supports-color@7.2.0)(yauzl@2.10.0)
+      '@wdio/config': 9.32.0(supports-color@7.2.0)
       '@wdio/logger': 9.29.1
       '@wdio/protocols': 9.31.5
       '@wdio/repl': 9.16.2
       '@wdio/types': 9.32.0
-      '@wdio/utils': 9.32.0(supports-color@7.2.0)(yauzl@2.10.0)
+      '@wdio/utils': 9.32.0(supports-color@7.2.0)
       archiver: 8.0.0
       aria-query: 5.3.0
       cheerio: 1.2.0
@@ -3055,7 +2995,7 @@ snapshots:
       rgb2hex: 0.2.5
       serialize-error: 12.0.0
       urlpattern-polyfill: 10.1.0
-      webdriver: 9.32.0(supports-color@7.2.0)(yauzl@2.10.0)
+      webdriver: 9.32.0(supports-color@7.2.0)
     transitivePeerDependencies:
       - bare-abort-controller
       - bufferutil
@@ -3115,12 +3055,6 @@ snapshots:
       string-width: 8.2.2
       y18n: 5.0.8
       yargs-parser: 22.0.0
-
-  yauzl@2.10.0:
-    dependencies:
-      buffer-crc32: 0.2.13
-      fd-slicer: 1.1.0
-    optional: true
 
   zip-stream@7.0.5:
     dependencies:
